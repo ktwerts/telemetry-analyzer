@@ -1,0 +1,25 @@
+# IntelliJ project files
+.idea/
+*.iml
+
+# Build output
+/out/
+build/
+target/
+*.class
+*.jar
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# JavaFX SDK (if bundled locally)
+javafx-sdk/
+
+# Dependency caches
+.gradle/
+.mvn/
