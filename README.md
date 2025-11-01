@@ -14,8 +14,6 @@ This project analyzes the telemetry, or data from a session of racing. This Proj
 Reads and visualizes lap performance, such as speed, throttle and brake percentage, as well as what gear the car is in.
 My next step with this project will be to parse .ibt files and translate them for this program to read and pull the appropriate metadata.
 
-Link to project:
-
 How It's Made:
 Tech used: Java, JavaFX
 
